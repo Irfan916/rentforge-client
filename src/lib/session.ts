@@ -5,11 +5,21 @@ import { auth, type SessionUser } from "@/lib/auth";
 import type { Role } from "@/types";
 
 export async function getSession() {
-  try {
-    return await auth.api.getSession({ headers: await headers() });
-  } catch {
-    return null;
+  // One retry: a transient Mongo hiccup must not bounce a logged-in user
+  // to the login page.
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const session = await auth.api.getSession({ headers: await headers() });
+      if (session || attempt === 1) return session;
+    } catch (error) {
+      if (attempt === 1) {
+        console.error("getSession failed:", error);
+        return null;
+      }
+    }
+    await new Promise((resolve) => setTimeout(resolve, 400));
   }
+  return null;
 }
 
 export function userRole(user: { role?: string | null } | null | undefined): Role {

@@ -96,10 +96,10 @@ export default async function AllEquipmentPage({
                     </td>
                     <td>
                       <span className="flex items-center gap-1">
-                        <Link href={`/equipment/${item._id}`} className="btn btn-ghost btn-sm">
+                        <Link prefetch={false} href={`/equipment/${item._id}`} className="btn btn-ghost btn-sm">
                           <FiEye /> View
                         </Link>
-                        <Link href={`/dashboard/my-equipment/${item._id}/edit`} className="btn btn-ghost btn-sm">
+                        <Link prefetch={false} href={`/dashboard/my-equipment/${item._id}/edit`} className="btn btn-ghost btn-sm">
                           <FiEdit /> Edit
                         </Link>
                         <DeleteEquipmentButton id={item._id} name={item.name} />

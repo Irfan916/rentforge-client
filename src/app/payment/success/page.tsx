@@ -80,7 +80,7 @@ export default async function PaymentSuccessPage({
           </>
         )}
         <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <Link href="/dashboard/my-rentals" className="btn btn-primary">
+          <Link prefetch={false} href="/dashboard/my-rentals" className="btn btn-primary">
             <FiList /> View My Rentals
           </Link>
           <Link href="/" className="btn btn-outline">

@@ -19,7 +19,7 @@ export default async function PaymentCancelPage() {
         it under My Rentals or browse for other equipment.
       </p>
       <div className="mt-8 flex flex-wrap justify-center gap-3">
-        <Link href="/dashboard/my-rentals" className="btn btn-primary"><FiList /> My Rentals</Link>
+        <Link prefetch={false} href="/dashboard/my-rentals" className="btn btn-primary"><FiList /> My Rentals</Link>
         <Link href="/" className="btn btn-outline"><FiHome /> Back to Home</Link>
       </div>
     </section>

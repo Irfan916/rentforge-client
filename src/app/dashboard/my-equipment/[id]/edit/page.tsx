@@ -23,7 +23,7 @@ export default async function EditEquipmentPage({
 
   return (
     <>
-      <Link href={isAdmin ? "/dashboard/all-equipment" : "/dashboard/my-equipment"} className="btn btn-ghost btn-sm -ml-2">
+      <Link prefetch={false} href={isAdmin ? "/dashboard/all-equipment" : "/dashboard/my-equipment"} className="btn btn-ghost btn-sm -ml-2">
         <FiArrowLeft /> Back
       </Link>
       <header className="mt-3">

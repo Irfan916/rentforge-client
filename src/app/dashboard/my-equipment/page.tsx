@@ -24,7 +24,7 @@ export default async function MyEquipmentPage() {
             once an admin approves them.
           </p>
         </div>
-        <Link href="/dashboard/add-equipment" className="btn btn-primary">
+        <Link prefetch={false} href="/dashboard/add-equipment" className="btn btn-primary">
           <FiPlusCircle /> Add Equipment
         </Link>
       </header>
@@ -70,10 +70,10 @@ export default async function MyEquipmentPage() {
                     </td>
                     <td>
                       <span className="flex items-center gap-1">
-                        <Link href={`/equipment/${item._id}`} className="btn btn-ghost btn-sm">
+                        <Link prefetch={false} href={`/equipment/${item._id}`} className="btn btn-ghost btn-sm">
                           <FiEye /> View
                         </Link>
-                        <Link href={`/dashboard/my-equipment/${item._id}/edit`} className="btn btn-ghost btn-sm">
+                        <Link prefetch={false} href={`/dashboard/my-equipment/${item._id}/edit`} className="btn btn-ghost btn-sm">
                           <FiEdit /> Edit
                         </Link>
                         <DeleteEquipmentButton id={item._id} name={item.name} />

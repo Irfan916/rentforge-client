@@ -49,7 +49,7 @@ export default async function FavoritesPage() {
                       <td className="whitespace-nowrap">{formatDate(favorite.createdAt)}</td>
                       <td>
                         <span className="flex items-center gap-1">
-                          {item && <Link href={`/equipment/${item._id}`} className="btn btn-primary btn-xs">View</Link>}
+                          {item && <Link prefetch={false} href={`/equipment/${item._id}`} className="btn btn-primary btn-xs">View</Link>}
                           <RemoveFavoriteButton equipmentId={favorite.equipmentId} />
                         </span>
                       </td>

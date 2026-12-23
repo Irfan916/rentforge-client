@@ -10,8 +10,9 @@ through Stripe Checkout.
 
 ## Live URL
 
-> Coming soon — the client will be deployed on Vercel and the API on Render.
-> Replace this line with the production URL after deployment.
+**https://rentforge-client.vercel.app**
+
+Server API: https://rentforge-server-zq02.onrender.com
 
 ## Features
 
@@ -88,9 +89,11 @@ with empty states if it is unreachable.
 
 ## Demo Accounts
 
-Seeded demo accounts (admin, owner, customer) are created by the server seed
-script — see the `rentforge-server` README for credentials. The admin account
-details are included with the assignment submission.
+| Role     | Email                    | Password       |
+| -------- | ------------------------ | -------------- |
+| Admin    | `admin@rentforge.demo`    | `Admin@123`    |
+| Owner    | `owner@rentforge.demo`    | `Owner@123`    |
+| Customer | `customer@rentforge.demo` | `Customer@123` |
 
 ## Stripe Test Payment
 
@@ -101,8 +104,8 @@ Use the Stripe test card at checkout:
 
 ## Screenshots
 
-> Screenshots of the home page, equipment catalogue, booking flow and the
-> three dashboards will be added here after deployment.
+See the live site above — home page, equipment catalogue, booking flow and
+the three role dashboards are all available with the demo accounts.
 
 ## Scripts
 

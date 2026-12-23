@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes: false;
+  logs: false;
+}
+
+/* ---------- RentForge light: warm off-white + charcoal + amber ---------- */
+@plugin "daisyui/theme" {
+  name: "rentforge";
+  default: true;
+  prefersdark: false;
+  color-scheme: light;
+
+  --color-base-100: oklch(98.5% 0.008 85);
+  --color-base-200: oklch(95.5% 0.012 85);
+  --color-base-300: oklch(90% 0.015 80);
+  --color-base-content: oklch(24% 0.02 260);
+
+  --color-primary: oklch(72% 0.17 65);
+  --color-primary-content: oklch(22% 0.04 60);
+  --color-secondary: oklch(28% 0.025 260);
+  --color-secondary-content: oklch(96% 0.01 85);
+  --color-accent: oklch(62% 0.19 45);
+  --color-accent-content: oklch(98% 0.01 85);
+  --color-neutral: oklch(26% 0.02 260);
+  --color-neutral-content: oklch(95% 0.01 85);
+
+  --color-info: oklch(58% 0.13 240);
+  --color-info-content: oklch(98% 0.01 240);
+  --color-success: oklch(55% 0.15 150);
+  --color-success-content: oklch(98% 0.01 150);
+  --color-warning: oklch(80% 0.16 80);
+  --color-warning-content: oklch(26% 0.06 70);
+  --color-error: oklch(55% 0.21 27);
+  --color-error-content: oklch(98% 0.01 27);
+
+  --radius-selector: 0.5rem;
+  --radius-field: 0.625rem;
+  --radius-box: 0.875rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+/* ---------- RentForge dark: deep charcoal/slate + amber ---------- */
+@plugin "daisyui/theme" {
+  name: "rentforge-dark";
+  default: false;
+  prefersdark: false;
+  color-scheme: dark;
+
+  --color-base-100: oklch(21% 0.018 260);
+  --color-base-200: oklch(18% 0.018 260);
+  --color-base-300: oklch(27% 0.02 260);
+  --color-base-content: oklch(93% 0.01 85);
+
+  --color-primary: oklch(76% 0.16 68);
+  --color-primary-content: oklch(20% 0.04 60);
+  --color-secondary: oklch(34% 0.025 260);
+  --color-secondary-content: oklch(94% 0.01 85);
+  --color-accent: oklch(68% 0.18 48);
+  --color-accent-content: oklch(18% 0.04 50);
+  --color-neutral: oklch(15% 0.015 260);
+  --color-neutral-content: oklch(93% 0.01 85);
+
+  --color-info: oklch(72% 0.12 240);
+  --color-info-content: oklch(18% 0.04 240);
+  --color-success: oklch(70% 0.15 150);
+  --color-success-content: oklch(17% 0.04 150);
+  --color-warning: oklch(82% 0.15 80);
+  --color-warning-content: oklch(24% 0.06 70);
+  --color-error: oklch(68% 0.19 27);
+  --color-error-content: oklch(18% 0.04 27);
+
+  --radius-selector: 0.5rem;
+  --radius-field: 0.625rem;
+  --radius-box: 0.875rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+@theme inline {
+  --font-sans: var(--font-barlow), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-barlow-condensed), var(--font-barlow), ui-sans-serif, sans-serif;
+}
+
+@layer base {
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+  }
+  h1 { font-size: clamp(2.4rem, 1.4rem + 3.6vw, 4.2rem); line-height: 1.02; }
+  h2 { font-size: clamp(1.8rem, 1.2rem + 2vw, 2.6rem); line-height: 1.08; }
+  h3 { font-size: 1.35rem; line-height: 1.15; }
+}
+
+@layer components {
+  .btn { font-weight: 600; }
+  /* Industrial hazard stripe accent */
+  .hazard {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      oklch(76% 0.16 68) 0 14px,
+      oklch(22% 0.02 260) 14px 28px
+    );
+  }
+  .hazard-thin {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      oklch(76% 0.16 68) 0 8px,
+      oklch(22% 0.02 260) 8px 16px
+    );
+  }
+}

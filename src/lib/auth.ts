@@ -11,7 +11,7 @@ const globalForMongo = globalThis as unknown as { mongoClient?: MongoClient };
 const client =
   globalForMongo.mongoClient ??
   new MongoClient(env.mongodbUri, { maxPoolSize: 10, serverSelectionTimeoutMS: 10000 });
-globalForMongo.mongoClient = client;
+if (process.env.NODE_ENV !== "production") globalForMongo.mongoClient = client;
 
 const googleConfigured = Boolean(env.googleClientId && env.googleClientSecret);
 

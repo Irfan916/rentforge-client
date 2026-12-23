@@ -68,7 +68,7 @@ export default function Navbar() {
           {!isPending &&
             (user ? (
               <>
-                <Link href="/dashboard" className="btn btn-primary btn-sm hidden sm:inline-flex">
+                <Link prefetch={false} href="/dashboard" className="btn btn-primary btn-sm hidden sm:inline-flex">
                   Dashboard
                 </Link>
                 <div className="dropdown dropdown-end">
@@ -88,8 +88,8 @@ export default function Navbar() {
                       <span className="truncate">{user.name}</span>
                       <span className="truncate text-xs font-normal opacity-70">{user.email}</span>
                     </li>
-                    <li><Link href="/dashboard">Dashboard</Link></li>
-                    <li><Link href="/dashboard/profile">Profile</Link></li>
+                    <li><Link prefetch={false} href="/dashboard">Dashboard</Link></li>
+                    <li><Link prefetch={false} href="/dashboard/profile">Profile</Link></li>
                     <li>
                       <button type="button" onClick={handleLogout}>
                         <FiLogOut /> Logout
@@ -125,7 +125,7 @@ export default function Navbar() {
             <div className="mt-2 flex gap-2 border-t border-base-300 pt-3">
               {user ? (
                 <>
-                  <Link href="/dashboard" className="btn btn-primary btn-sm flex-1" onClick={() => setOpen(false)}>Dashboard</Link>
+                  <Link prefetch={false} href="/dashboard" className="btn btn-primary btn-sm flex-1" onClick={() => setOpen(false)}>Dashboard</Link>
                   <button type="button" className="btn btn-outline btn-sm flex-1" onClick={handleLogout}>
                     <FiLogOut /> Logout
                   </button>

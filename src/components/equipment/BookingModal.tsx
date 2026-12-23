@@ -8,7 +8,10 @@ import { formatBDT, rentalUnitLabel, rentalUnits } from "@/lib/format";
 import type { Equipment } from "@/types";
 
 function todayISO(): string {
-  return new Date().toISOString().slice(0, 10);
+  // Local calendar date (not UTC) so the default/min date matches the user.
+  const now = new Date();
+  const local = new Date(now.getTime() - now.getTimezoneOffset() * 60000);
+  return local.toISOString().slice(0, 10);
 }
 
 export default function BookingModal({ equipment }: { equipment: Equipment }) {
@@ -32,6 +35,8 @@ export default function BookingModal({ equipment }: { equipment: Equipment }) {
     event.preventDefault();
     const next: Record<string, string> = {};
     if (!startDate) next.startDate = "Choose a start date.";
+    if (startDate && startDate < todayISO())
+      next.startDate = "Start date cannot be in the past.";
     if (!endDate) next.endDate = "Choose an end date.";
     if (startDate && endDate && endDate < startDate)
       next.endDate = "End date must be on or after the start date.";

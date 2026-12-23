@@ -7,8 +7,8 @@ export const metadata: Metadata = { title: "Contact" };
 
 const DETAILS = [
   { icon: FiMapPin, label: "Office", value: "House 12, Road 5, Dhanmondi, Dhaka 1205, Bangladesh" },
-  { icon: FiPhone, label: "Phone", value: "+880 1700-000000" },
-  { icon: FiMail, label: "Email", value: "support@rentforge.example" },
+  { icon: FiPhone, label: "Phone", value: "+880 1700-123456" },
+  { icon: FiMail, label: "Email", value: "support@rentforge.com.bd" },
   { icon: FiClock, label: "Hours", value: "Every day, 8 AM - 10 PM (Asia/Dhaka)" },
 ];
 

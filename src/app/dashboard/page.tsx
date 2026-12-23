@@ -62,8 +62,8 @@ export default async function DashboardPage() {
         </div>
         <div className="mt-8 flex flex-wrap gap-3">
           <Link href="/equipment" className="btn btn-primary">Browse Equipment <FiArrowRight /></Link>
-          <Link href="/dashboard/my-rentals" className="btn btn-outline">My Rentals</Link>
-          <Link href="/dashboard/favorites" className="btn btn-outline">Favorites</Link>
+          <Link prefetch={false} href="/dashboard/my-rentals" className="btn btn-outline">My Rentals</Link>
+          <Link prefetch={false} href="/dashboard/favorites" className="btn btn-outline">Favorites</Link>
         </div>
       </>
     );
@@ -94,9 +94,9 @@ export default async function DashboardPage() {
           </div>
         </section>
         <div className="mt-8 flex flex-wrap gap-3">
-          <Link href="/dashboard/add-equipment" className="btn btn-primary"><FiPlusCircle /> Add Equipment</Link>
-          <Link href="/dashboard/my-equipment" className="btn btn-outline">My Equipment</Link>
-          <Link href="/dashboard/equipment-rentals" className="btn btn-outline">Equipment Rentals</Link>
+          <Link prefetch={false} href="/dashboard/add-equipment" className="btn btn-primary"><FiPlusCircle /> Add Equipment</Link>
+          <Link prefetch={false} href="/dashboard/my-equipment" className="btn btn-outline">My Equipment</Link>
+          <Link prefetch={false} href="/dashboard/equipment-rentals" className="btn btn-outline">Equipment Rentals</Link>
         </div>
       </>
     );
@@ -127,9 +127,9 @@ export default async function DashboardPage() {
         </div>
       </section>
       <div className="mt-8 flex flex-wrap gap-3">
-        <Link href="/dashboard/all-equipment" className="btn btn-primary">Review Equipment <FiArrowRight /></Link>
-        <Link href="/dashboard/all-users" className="btn btn-outline">All Users</Link>
-        <Link href="/dashboard/all-rentals" className="btn btn-outline">All Rentals</Link>
+        <Link prefetch={false} href="/dashboard/all-equipment" className="btn btn-primary">Review Equipment <FiArrowRight /></Link>
+        <Link prefetch={false} href="/dashboard/all-users" className="btn btn-outline">All Users</Link>
+        <Link prefetch={false} href="/dashboard/all-rentals" className="btn btn-outline">All Rentals</Link>
       </div>
     </>
   );

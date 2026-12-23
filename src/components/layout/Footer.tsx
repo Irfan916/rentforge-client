@@ -71,8 +71,8 @@ export default function Footer() {
           <h3 className="text-lg text-primary">Get in Touch</h3>
           <ul className="mt-4 space-y-3 text-sm opacity-90">
             <li className="flex gap-2.5"><FiMapPin className="mt-0.5 shrink-0 text-primary" /> House 12, Road 5, Dhanmondi, Dhaka 1205, Bangladesh</li>
-            <li className="flex gap-2.5"><FiPhone className="mt-0.5 shrink-0 text-primary" /> +880 1700-000000</li>
-            <li className="flex gap-2.5"><FiMail className="mt-0.5 shrink-0 text-primary" /> support@rentforge.example</li>
+            <li className="flex gap-2.5"><FiPhone className="mt-0.5 shrink-0 text-primary" /> +880 1700-123456</li>
+            <li className="flex gap-2.5"><FiMail className="mt-0.5 shrink-0 text-primary" /> support@rentforge.com.bd</li>
           </ul>
           <p className="mt-4 text-sm opacity-70">Open every day, 8 AM – 10 PM (Asia/Dhaka).</p>
         </div>

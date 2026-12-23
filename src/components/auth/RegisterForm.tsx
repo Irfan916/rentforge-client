@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { FiShoppingBag, FiTool } from "react-icons/fi";
 import { toast } from "react-toastify";
@@ -12,7 +11,6 @@ import { signUp } from "@/lib/auth-client";
 type RegisterRole = "customer" | "owner";
 
 export default function RegisterForm() {
-  const router = useRouter();
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [image, setImage] = useState("");
@@ -60,8 +58,9 @@ export default function RegisterForm() {
       return;
     }
     toast.success("Account created. Welcome to RentForge!");
-    router.push("/dashboard");
-    router.refresh();
+    // Full-page navigation: avoids serving a stale prefetched login redirect.
+    // eslint-disable-next-line @next/next/no-location-assign-relative-destination
+    window.location.href = "/dashboard";
   }
 
   const field = (

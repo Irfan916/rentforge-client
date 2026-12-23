@@ -79,6 +79,7 @@ export default function Sidebar({
         return (
           <Link
             key={link.href}
+            prefetch={false}
             href={link.href}
             onClick={() => setOpen(false)}
             className={`flex items-center gap-3 rounded-xl px-3.5 py-2.5 font-semibold transition-colors ${

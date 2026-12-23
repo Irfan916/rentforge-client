@@ -57,7 +57,7 @@ export default function EquipmentCard({
             </span>
             <span className="text-sm opacity-70"> / {rentalUnitLabel(equipment.rentalType)}</span>
           </p>
-          <Link href={detailsHref} className="btn btn-primary btn-sm shrink-0">
+          <Link prefetch={false} href={detailsHref} className="btn btn-primary btn-sm shrink-0">
             View Details <FiArrowRight />
           </Link>
         </div>

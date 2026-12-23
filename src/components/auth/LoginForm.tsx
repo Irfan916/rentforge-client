@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { toast } from "react-toastify";
 import GoogleButton from "@/components/auth/GoogleButton";
@@ -9,7 +8,6 @@ import PasswordField from "@/components/auth/PasswordField";
 import { signIn } from "@/lib/auth-client";
 
 export default function LoginForm({ callbackUrl = "/dashboard" }: { callbackUrl?: string }) {
-  const router = useRouter();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [errors, setErrors] = useState<{ email?: string; password?: string }>({});
@@ -31,8 +29,8 @@ export default function LoginForm({ callbackUrl = "/dashboard" }: { callbackUrl?
       return;
     }
     toast.success("Welcome back to RentForge!");
-    router.push(callbackUrl.startsWith("/") ? callbackUrl : "/dashboard");
-    router.refresh();
+    // Full-page navigation: avoids serving a stale prefetched login redirect.
+    window.location.href = callbackUrl.startsWith("/") ? callbackUrl : "/dashboard";
   }
 
   return (

@@ -87,13 +87,6 @@ with empty states if it is unreachable.
 | `NEXT_PUBLIC_GOOGLE_ENABLED` | Set to `true` to show the Google button |
 | `NEXT_PUBLIC_IMGBB_API_KEY` | imgbb uploads for equipment photos (optional) |
 
-## Demo Accounts
-
-| Role     | Email                    | Password       |
-| -------- | ------------------------ | -------------- |
-| Admin    | `admin@rentforge.demo`    | `Admin@123`    |
-| Owner    | `owner@rentforge.demo`    | `Owner@123`    |
-| Customer | `customer@rentforge.demo` | `Customer@123` |
 
 ## Stripe Test Payment
 
